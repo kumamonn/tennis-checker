@@ -3,10 +3,10 @@ $COAT_URL_HASH = @{
     "奥戸総スポ" = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '500700')"
     #"水元"        = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '500930')"
     #"東金町"       = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '501700')"
-    "渋江公園"                 = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '501800')"
-    "小菅東"       = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '501900')"
-    "上千葉"         = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '502000')"
-    "にいじゅく"     = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '503200')"
+    #"渋江公園"                 = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '501800')"
+    #"小菅東"       = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '501900')"
+    #"上千葉"         = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '502000')"
+    #"にいじゅく"     = "javascript:sendBldCd((_dom == 3) ? document.layers['disp'].document.form1 : document.form1, gRsvWTransInstSrchInstAction, '503200')"
 }
 
 #検索コート（平日）
